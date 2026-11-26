@@ -23,7 +23,9 @@ A neural network implemented from scratch for the classification of two-dimensio
 
 - Synthetic training and testing dataset generation
 - Three configurable hidden layers
-- Tanh, Logistic and ReLU activation functions
+- Tanh activation function in the first two hidden layers
+- Configurable activation function (Tanh, Logistic or ReLU) in the third hidden layer
+- Logistic activation function in the output layer
 - Backpropagation
 - Mini-batch gradient descent
 - Configurable batch size
@@ -45,6 +47,7 @@ The following configuration was used to reproduce the best accuracy recorded in 
 | First hidden layer activation | Tanh |
 | Second hidden layer activation | Tanh |
 | Third hidden layer activation | Logistic |
+| Output layer activation | Logistic |
 | Learning rate | 0.001 |
 | Mini-batch size | 20 |
 | Training samples | 4,000 |
@@ -210,6 +213,16 @@ java -cp out RunPT
 
 Enter the desired neural network parameters when prompted.
 
+To reproduce the reported classification results, use the following configuration:
+
+| Input | Value |
+|---|---:|
+| H1 size | 25 |
+| H2 size | 25 |
+| H3 size | 25 |
+| Activation function | 2 (Logistic) |
+| Mini-batch size | 20 |
+
 Visualize the classification results:
 
 ```bash
@@ -263,13 +276,12 @@ Both projects were manually tested after code cleanup.
 
 ## Academic Context and Authorship
 
-These projects were originally submitted as part of a two-student academic assignment. The implementation of both projects was completed independently by the repository author.
+Both projects were developed individually by the repository author as part of the Computational Intelligence course.
 
 After the original submission, AI-assisted code cleanup was performed to improve naming conventions, comments, input validation, resource management and result file handling.
 
-The original core algorithms were preserved, and the reported experimental results were reproduced after the cleanup.
+The original core algorithms were preserved, and the original experimental results were reproduced after the cleanup.
 
 ## References
 
 - [K-Means++ Initialization](https://en.wikipedia.org/wiki/K-means%2B%2B)
-
