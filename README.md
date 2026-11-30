@@ -285,3 +285,19 @@ The original core algorithms were preserved, and the original experimental resul
 ## References
 
 - [K-Means++ Initialization](https://en.wikipedia.org/wiki/K-means%2B%2B)
+
+## Copyright and Attribution
+
+The original MLP and K-Means implementations and their documentation
+were developed individually by the repository author.
+
+All rights reserved for the original student-developed code and
+documentation. No open-source license is granted for these contributions.
+
+The projects may not be presented as another person's own work or falsely
+attributed to someone other than their author. Reuse or redistribution
+requires the author's permission, except as otherwise permitted by
+applicable law or the GitHub platform terms.
+
+The original academic assignment specifications and any third-party
+software remain subject to the rights of their respective owners.
